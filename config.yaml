@@ -1,0 +1,32 @@
+queue: normal
+project: y99
+walltime: 02:00:00
+ncpus: 96
+mem: 80GB
+jobname: PI_1.5_01
+
+model: mom
+input: 
+   - /g/data/y99/dkh157/mom/input/CM2_1.5
+   - /g/data/y99/dkh157/tmm_khatiwala/Matrix_PI_1.5/tracer_sets/tracer_set_01.nc
+
+exe: /g/data/y99/dkh157/mom/bin/fms_CM2M.x
+
+restart: /g/data/y99/dkh157/gfdl_archive/CM2_diags/restart399
+
+qsub_flags: '-j oe'
+
+storage:
+      gdata:
+            - y99
+            - hh5
+      scratch:
+            - y99
+
+collate:
+   walltime: 01:00:00
+   mem: 2GB
+   exe: /g/data/y99/dkh157/mom/bin/mppnccombine
+
+#postscript: moc.sh
+restart_freq: 1

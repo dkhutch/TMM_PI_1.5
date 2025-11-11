@@ -1,0 +1,8 @@
+format: yamanifest
+version: 1.0
+---
+work/fms_CM2M.x:
+  fullpath: /g/data/y99/dkh157/mom/bin/fms_CM2M.x
+  hashes:
+    binhash: 9e0aaecc33e08ca33995b95c1d8e1ae7
+    md5: 693f8c7f44ab309ea1b910ce0f4e202f

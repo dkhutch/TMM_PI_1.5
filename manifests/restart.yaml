@@ -1,0 +1,133 @@
+format: yamanifest
+version: 1.0
+---
+work/INPUT/atmos_coupled.res.nc:
+  fullpath: /g/data/y99/dkh157/gfdl_archive/CM2_diags/restart399/atmos_coupled.res.nc
+  hashes:
+    binhash: 73c05f1fa1bb596b6f1159b92f3b6fb1
+    md5: 0171e3af6ba3b817ab4032176d7ac956
+work/INPUT/atmos_tracers.res.nc:
+  fullpath: /g/data/y99/dkh157/gfdl_archive/CM2_diags/restart399/atmos_tracers.res.nc
+  hashes:
+    binhash: 217911abe8504821a1a95206837044cf
+    md5: 802bcaeaf0c81677d650c41a2731a9a1
+work/INPUT/coupler.res:
+  fullpath: /g/data/y99/dkh157/gfdl_archive/CM2_diags/restart399/coupler.res
+  hashes:
+    binhash: 6f59c7c36de9b9e6295f236b379b09f4
+    md5: 3b4ab1db3a0b8709265c940f635fe884
+work/INPUT/fv_rst.res.nc:
+  fullpath: /g/data/y99/dkh157/gfdl_archive/CM2_diags/restart399/fv_rst.res.nc
+  hashes:
+    binhash: 1265c5410a8b5ecc024d4482f8e9b1c2
+    md5: 36793c241151867d3959d7da69602136
+work/INPUT/fv_srf_wnd.res.nc:
+  fullpath: /g/data/y99/dkh157/gfdl_archive/CM2_diags/restart399/fv_srf_wnd.res.nc
+  hashes:
+    binhash: c4b25a5125e4f944c5f5a90077ffb497
+    md5: ee0b75b6dcc732f56876357c9c87e787
+work/INPUT/ice_model.res.nc:
+  fullpath: /g/data/y99/dkh157/gfdl_archive/CM2_diags/restart399/ice_model.res.nc
+  hashes:
+    binhash: 378bc17c0710a442c52b078a45a3acf7
+    md5: 8b09a43930411579ad5012430773d534
+work/INPUT/mg_drag.res.nc:
+  fullpath: /g/data/y99/dkh157/gfdl_archive/CM2_diags/restart399/mg_drag.res.nc
+  hashes:
+    binhash: 669532b8c2e262e0957ca30a6f42966b
+    md5: 95fc047069c9a79f0ae81c07f33808ae
+work/INPUT/ocean_age.res.nc:
+  fullpath: /g/data/y99/dkh157/gfdl_archive/CM2_diags/restart399/ocean_age.res.nc
+  hashes:
+    binhash: 402b555232369ed0cfc9ed722c6db2a3
+    md5: bb318c76fb5b3d7abc5412cad4c181f4
+work/INPUT/ocean_barotropic.res.nc:
+  fullpath: /g/data/y99/dkh157/gfdl_archive/CM2_diags/restart399/ocean_barotropic.res.nc
+  hashes:
+    binhash: 24d67618c60e576a4da8490502267ad5
+    md5: ab236d67e7db40d9340b38a27c418a2b
+work/INPUT/ocean_con_temp.res.nc:
+  fullpath: /g/data/y99/dkh157/gfdl_archive/CM2_diags/restart399/ocean_con_temp.res.nc
+  hashes:
+    binhash: 6bc7aa971122a4324aea705de30452a6
+    md5: 81c75d313b31dacc4849fc1758e71b9f
+work/INPUT/ocean_density.res.nc:
+  fullpath: /g/data/y99/dkh157/gfdl_archive/CM2_diags/restart399/ocean_density.res.nc
+  hashes:
+    binhash: db961a2b6192b06790e96f0b838dedbd
+    md5: 8c71aaa4691a06dec3798cadda0b2c4a
+work/INPUT/ocean_frazil.res.nc:
+  fullpath: /g/data/y99/dkh157/gfdl_archive/CM2_diags/restart399/ocean_frazil.res.nc
+  hashes:
+    binhash: 7385304ad8dda13caa9ef95c65580fb8
+    md5: d18e6f691466765d3c580afd7baa59b4
+work/INPUT/ocean_lap_friction.res.nc:
+  fullpath: /g/data/y99/dkh157/gfdl_archive/CM2_diags/restart399/ocean_lap_friction.res.nc
+  hashes:
+    binhash: 80a8c08ea7c6592abdaed278cb077ebf
+    md5: 394f6bd75ddaa8a93d329e77f0b87391
+work/INPUT/ocean_neutral.res.nc:
+  fullpath: /g/data/y99/dkh157/gfdl_archive/CM2_diags/restart399/ocean_neutral.res.nc
+  hashes:
+    binhash: 53f1c6229aa24182ebbee91019120ba6
+    md5: d5c64de0d924907975944f9823ec7d61
+work/INPUT/ocean_sbc.res.nc:
+  fullpath: /g/data/y99/dkh157/gfdl_archive/CM2_diags/restart399/ocean_sbc.res.nc
+  hashes:
+    binhash: 1359e25832172f4a4afd0b0e99236c15
+    md5: fd526c8b8707105e62483f1cbc77dbe4
+work/INPUT/ocean_sigma_transport.res.nc:
+  fullpath: /g/data/y99/dkh157/gfdl_archive/CM2_diags/restart399/ocean_sigma_transport.res.nc
+  hashes:
+    binhash: 48c25c684635b388b9eb24e19dbafa0b
+    md5: dee82cb5e7e623169495c025c784bbe5
+work/INPUT/ocean_temp_salt.res.nc:
+  fullpath: /g/data/y99/dkh157/gfdl_archive/CM2_diags/restart399/ocean_temp_salt.res.nc
+  hashes:
+    binhash: 18538fd54c385d7b52da64cc21f89c33
+    md5: 8735663c968f35aae95bf459fc302a78
+work/INPUT/ocean_thickness.res.nc:
+  fullpath: /g/data/y99/dkh157/gfdl_archive/CM2_diags/restart399/ocean_thickness.res.nc
+  hashes:
+    binhash: 39ea817a0a69c037681fc13775c1c6fc
+    md5: daaa952d378dbccf2cc365ca5cd34eaa
+work/INPUT/ocean_tracer.res:
+  fullpath: /g/data/y99/dkh157/gfdl_archive/CM2_diags/restart399/ocean_tracer.res
+  hashes:
+    binhash: 045fb9bd51c72b240cabf41ccfa59b1d
+    md5: 4d1235ed3a283831dae14b1bff278227
+work/INPUT/ocean_velocity.res.nc:
+  fullpath: /g/data/y99/dkh157/gfdl_archive/CM2_diags/restart399/ocean_velocity.res.nc
+  hashes:
+    binhash: 314d89a94228fc12575b9d563c62142a
+    md5: c58905c7f51d56b5168c74b043f7ca2e
+work/INPUT/ocean_velocity_advection.res.nc:
+  fullpath: /g/data/y99/dkh157/gfdl_archive/CM2_diags/restart399/ocean_velocity_advection.res.nc
+  hashes:
+    binhash: cc29d6a8810a060232ecc8ed890b4c7b
+    md5: 4aa074a4c443d86d601e9a6298d86c3b
+work/INPUT/physics_driver.res.nc:
+  fullpath: /g/data/y99/dkh157/gfdl_archive/CM2_diags/restart399/physics_driver.res.nc
+  hashes:
+    binhash: bdb082b3dff16de919122856c6edfbe8
+    md5: d0be0062d7df441d5a2e952250288e32
+work/INPUT/radiative_gases.res.nc:
+  fullpath: /g/data/y99/dkh157/gfdl_archive/CM2_diags/restart399/radiative_gases.res.nc
+  hashes:
+    binhash: 3636f7e7247af6a301d079310ec59e03
+    md5: f72607c75a8cb91dad85d6bdf0281be7
+work/INPUT/soil.res.nc:
+  fullpath: /g/data/y99/dkh157/gfdl_archive/CM2_diags/restart399/soil.res.nc
+  hashes:
+    binhash: b84ad2b2008fbd31a48590728ab920bd
+    md5: 812964e83e73f468ab1332bd3af9e5fe
+work/INPUT/strat_cloud.res.nc:
+  fullpath: /g/data/y99/dkh157/gfdl_archive/CM2_diags/restart399/strat_cloud.res.nc
+  hashes:
+    binhash: 9757cb2a1322aa11216793af15c84268
+    md5: 5e152b4bd7d8cc5a0453fd921b612b94
+work/INPUT/vegetation.res.nc:
+  fullpath: /g/data/y99/dkh157/gfdl_archive/CM2_diags/restart399/vegetation.res.nc
+  hashes:
+    binhash: 8f03e71e51b1b70cb978c2724d97c0b4
+    md5: 3d1f1629554d4cb3c65392a58e8788f8

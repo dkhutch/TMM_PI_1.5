@@ -1,0 +1,823 @@
+format: yamanifest
+version: 1.0
+---
+work/INPUT/BetaDistributionTable.txt:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/BetaDistributionTable.txt
+  hashes:
+    binhash: 60708c0a436b9bcc8e9576063d0985ee
+    md5: 1ad0a68926bbb72c356e1c54fa69ad80
+work/INPUT/OLD_river_destination_field:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/OLD_river_destination_field
+  hashes:
+    binhash: a742b07006973f7c439e21e442d2bd06
+    md5: 850b46eee9b888dfe779fbd4de34eb4d
+work/INPUT/aerosol.climatology.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/aerosol.climatology.nc
+  hashes:
+    binhash: ae8f648d16179e86361e78cc3a52f192
+    md5: 37ac6793c23fe58283c2fdc214aa6b39
+work/INPUT/aerosol.optical.dat:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/aerosol.optical.dat
+  hashes:
+    binhash: 8f9c6ad6287426ff2af0ca3430529ca0
+    md5: 20fc3f80b3967f94c394890767c78446
+work/INPUT/albedo.data.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/albedo.data.nc
+  hashes:
+    binhash: 8c18c4fe26fc839b30f24098f79d27db
+    md5: 6c739b9ef84d6057c416b99af7921f19
+work/INPUT/annual_mean_ozone:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/annual_mean_ozone
+  hashes:
+    binhash: b36ae2185d54588ce1960bbfed956832
+    md5: 1d283a2dfa45074130308cc917b348cb
+work/INPUT/asmsw_data.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/asmsw_data.nc
+  hashes:
+    binhash: 3b76590b6e7eed132be8261863e497ca
+    md5: 69824ce3cbcceca548f16b05664b1feb
+work/INPUT/atmos_hgrid.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/atmos_hgrid.nc
+  hashes:
+    binhash: ff45525c968aeab38ddd39cd33779e69
+    md5: efebb76d7416b088c3af4c28650ea6c8
+work/INPUT/atmos_mosaic.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/atmos_mosaic.nc
+  hashes:
+    binhash: dd31bf23f640ed47fcfcab5e5f47b036
+    md5: 83ef27908436553f303cbe6c953481fb
+work/INPUT/atmos_mosaic_tile1Xland_mosaic_tile1.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/atmos_mosaic_tile1Xland_mosaic_tile1.nc
+  hashes:
+    binhash: 35da298af21ca6f82276a866e8f49208
+    md5: 2f56a91d42395a8fd3a30ec5411dab69
+work/INPUT/atmos_mosaic_tile1Xocean_mosaic_tile1.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/atmos_mosaic_tile1Xocean_mosaic_tile1.nc
+  hashes:
+    binhash: 46ebb184ceeeea5d77840408fc10902f
+    md5: a30425106c04040fb78b77adc27811f8
+work/INPUT/ch4_gblannualdata:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/ch4_gblannualdata
+  hashes:
+    binhash: 318c4a668dc0cf6b972892bacf6e4597
+    md5: 830b4015668440bf38d876a5a8fdf216
+work/INPUT/cns_0_10701200.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/cns_0_10701200.nc
+  hashes:
+    binhash: 21234543282ef2fd144022f70ff66e08
+    md5: cb9913a269e77d20544d86be2457a24c
+work/INPUT/cns_0_12001400.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/cns_0_12001400.nc
+  hashes:
+    binhash: e40283b6e11723708c5a8da31217df63
+    md5: cb9913a269e77d20544d86be2457a24c
+work/INPUT/cns_0_43um.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/cns_0_43um.nc
+  hashes:
+    binhash: b4e8ae53ed752aee3afd66d6d1262bbb
+    md5: cd323cf08a9f45cd64e4842fc5dd9c0c
+work/INPUT/cns_0_490630.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/cns_0_490630.nc
+  hashes:
+    binhash: 218f91b0aaa2f5e70829163519acc767
+    md5: cb9913a269e77d20544d86be2457a24c
+work/INPUT/cns_0_490850.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/cns_0_490850.nc
+  hashes:
+    binhash: f3e3277d490a2e71156e36390e5f2a28
+    md5: cb9913a269e77d20544d86be2457a24c
+work/INPUT/cns_0_560630.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/cns_0_560630.nc
+  hashes:
+    binhash: 5e219cc72e6c5468215ff5f7b5597f32
+    md5: cb9913a269e77d20544d86be2457a24c
+work/INPUT/cns_0_630700.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/cns_0_630700.nc
+  hashes:
+    binhash: a5424603242b784260ca1862073a7a9b
+    md5: cb9913a269e77d20544d86be2457a24c
+work/INPUT/cns_0_700850.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/cns_0_700850.nc
+  hashes:
+    binhash: cd619f41567e5d7ec0d1e189eb440151
+    md5: cb9913a269e77d20544d86be2457a24c
+work/INPUT/cns_1250_12001400.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/cns_1250_12001400.nc
+  hashes:
+    binhash: dbb4823cabfd60cc3c0992ed0acdc8e4
+    md5: db4468de45daeab57db33ba1c62c3ef4
+work/INPUT/cns_1320_43um.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/cns_1320_43um.nc
+  hashes:
+    binhash: 47368eb904106e79364c1247f30a4c97
+    md5: d3fd679640472c8b4685b58a491b2957
+work/INPUT/cns_1320_490630.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/cns_1320_490630.nc
+  hashes:
+    binhash: 82a29fa433d0eb99cc809f09480d84e7
+    md5: 65ecd3c000a08842cca8da902f1971dd
+work/INPUT/cns_1320_490850.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/cns_1320_490850.nc
+  hashes:
+    binhash: 240200a5f92f4955fd63035171f0ed43
+    md5: 6dd008d6ef1e3d689dc56c5a17fc1a9c
+work/INPUT/cns_1320_630700.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/cns_1320_630700.nc
+  hashes:
+    binhash: b25f96bb691eb2ede207938207c2b44e
+    md5: b006d9b5da15730360f975169e614339
+work/INPUT/cns_1320_700850.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/cns_1320_700850.nc
+  hashes:
+    binhash: 99d53b2b6b2feba07c21b0ada417003c
+    md5: ef0abb2e678449fe4b3a4e4d3c858a20
+work/INPUT/cns_1600_43um.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/cns_1600_43um.nc
+  hashes:
+    binhash: 97761df1842e52c0fc3b3e3799f5e2e6
+    md5: d9a43d03d65a13402e2515e4dd0ac26b
+work/INPUT/cns_1600_490630.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/cns_1600_490630.nc
+  hashes:
+    binhash: ec88243f937b8c36798fa88f488d48ea
+    md5: 03210c7d1a74d56385f6ff9e15d2c7ff
+work/INPUT/cns_1600_490670.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/cns_1600_490670.nc
+  hashes:
+    binhash: e6553c0e0618c982ab8daea4536f6afb
+    md5: df55786f427b1a5e7f3b49c77f6b8120
+work/INPUT/cns_1600_490850.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/cns_1600_490850.nc
+  hashes:
+    binhash: 07e98b67f8e46fa905b68a7c358f02a5
+    md5: 1290844b3faa36bafecdf6a208dfdc39
+work/INPUT/cns_1600_630700.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/cns_1600_630700.nc
+  hashes:
+    binhash: cab4b9ada0f046e83b51054643940b3d
+    md5: c84f952641d22604cdd3d55ccb5c2a61
+work/INPUT/cns_1600_670850.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/cns_1600_670850.nc
+  hashes:
+    binhash: 4f9a084e7260a7d4dbeda324bb271b6d
+    md5: 35683110a2d433a9c79e8216066573d9
+work/INPUT/cns_1600_700850.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/cns_1600_700850.nc
+  hashes:
+    binhash: bcf14b3fa8b0dbe47c3b685df7f0b8df
+    md5: 18b362c3ad1a58732ebd9dd7ad5bffa8
+work/INPUT/cns_165_43um.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/cns_165_43um.nc
+  hashes:
+    binhash: d04117a01ee0435bf347d38f5257d08d
+    md5: 067ed31c3acbbdd15772bba757b74771
+work/INPUT/cns_165_490630.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/cns_165_490630.nc
+  hashes:
+    binhash: 83b5cf8775fb78ce9d57d66728c2a1cf
+    md5: 76ed63a73c50c511138d6a1aedc771cd
+work/INPUT/cns_165_490850.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/cns_165_490850.nc
+  hashes:
+    binhash: 618258d8c0cac7e285f794d45ec768cd
+    md5: bf98f34676bc2a1c26f61e7ff7670594
+work/INPUT/cns_165_630700.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/cns_165_630700.nc
+  hashes:
+    binhash: 930a82ad0c32599ba9a1418aa7249f8e
+    md5: 83e9a338dcbaf4531b30f39e5630eda7
+work/INPUT/cns_165_700850.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/cns_165_700850.nc
+  hashes:
+    binhash: 0fd4282496a4942654f680fb9b40de1c
+    md5: 8d1f43899bced2d4ec4dbd6918a9fbff
+work/INPUT/cns_1750_12001400.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/cns_1750_12001400.nc
+  hashes:
+    binhash: 6b8e0fb126ad5b2d2554976a2b9b91f5
+    md5: 3e7b3b60252b7a6a138d7713bd97e1cf
+work/INPUT/cns_180_10701200.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/cns_180_10701200.nc
+  hashes:
+    binhash: 591047b3b861709ac70c9ed0f686d2dc
+    md5: 4e86793d1f4a0c0c75a7b7993fa4ea81
+work/INPUT/cns_180_12001400.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/cns_180_12001400.nc
+  hashes:
+    binhash: 3199b3b6fa07ae04560053722901f166
+    md5: f936e8168a64156aab029b974c8cfaf5
+work/INPUT/cns_180_560630.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/cns_180_560630.nc
+  hashes:
+    binhash: cbdad3e2ce2992e9ba83ba33fa6912b5
+    md5: c8a13468ed3d13c402851203b91aecc0
+work/INPUT/cns_2250_12001400.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/cns_2250_12001400.nc
+  hashes:
+    binhash: 6683e55c2c8cc4d14745d1a30ebc08a7
+    md5: 4f75d53ba136f91aa6b6801c590a043a
+work/INPUT/cns_275_10701200.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/cns_275_10701200.nc
+  hashes:
+    binhash: 7e2acf7698352b830c9a0ff14ee999e5
+    md5: 13234d61ae77e30afc336a38dcee0733
+work/INPUT/cns_275_12001400.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/cns_275_12001400.nc
+  hashes:
+    binhash: d4c259a160e46fea5b6a7a50804a93fb
+    md5: b6fe5d8d7c680598cb3b46e9ef4a3933
+work/INPUT/cns_275_560630.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/cns_275_560630.nc
+  hashes:
+    binhash: e089020f74abc415e40eaa66acc74e48
+    md5: 748df952af9378173f558b5c07dfb3ec
+work/INPUT/cns_2800_12001400.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/cns_2800_12001400.nc
+  hashes:
+    binhash: d721c2ba0ec0d5202e976d286ddfe363
+    md5: bf8c8d95b4b56240553d3ff14b4db7d4
+work/INPUT/cns_280_10701200.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/cns_280_10701200.nc
+  hashes:
+    binhash: 4d48f8087f83dc0d00ea3d8b0251db74
+    md5: 43277979b95f0c34a550555cbc7e8b15
+work/INPUT/cns_280_12001400.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/cns_280_12001400.nc
+  hashes:
+    binhash: ec936b954c6d037cdb7b7d21633d64d9
+    md5: 46ede91675a0652a6bd78e257b067547
+work/INPUT/cns_280_560630.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/cns_280_560630.nc
+  hashes:
+    binhash: 0677faae913fbf0e1c5fdf6b70c6b029
+    md5: b42128ed92d20ce0ff9bb58b5e9875ff
+work/INPUT/cns_300_12001400.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/cns_300_12001400.nc
+  hashes:
+    binhash: c3cf196e23b01a31af9a4d34f02948f2
+    md5: d87c8a938d9aba56850cfd25582a8585
+work/INPUT/cns_300_43um.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/cns_300_43um.nc
+  hashes:
+    binhash: e4dfe294be6d235dff1074459107e3da
+    md5: eb7649787d895351cec339fd571ca7e3
+work/INPUT/cns_300_490630.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/cns_300_490630.nc
+  hashes:
+    binhash: 121d4768efb424d37ea4f35e095e795e
+    md5: 49de59e0d31410bf3c1fd0ba0a3255e2
+work/INPUT/cns_300_490850.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/cns_300_490850.nc
+  hashes:
+    binhash: 8cdb2a874486ab32d51a86a008bfb03b
+    md5: d92f2661d6a253bbf4b74b62f77501cc
+work/INPUT/cns_300_630700.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/cns_300_630700.nc
+  hashes:
+    binhash: 756ca0b8f3a6fd44a27e055b8e45f00d
+    md5: 04ca98424413eb0bb5be8b26f5f7127d
+work/INPUT/cns_300_700850.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/cns_300_700850.nc
+  hashes:
+    binhash: 3d85102f63f291f0b53ac7dd9b2b3ea9
+    md5: b5ae0ddeb6a6e51330dca0d36f24da1e
+work/INPUT/cns_310_10701200.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/cns_310_10701200.nc
+  hashes:
+    binhash: e39e57528c19edb03adbdfd86e8c3236
+    md5: 0fd29e5dcb637c25901fcf7198aaf34c
+work/INPUT/cns_310_12001400.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/cns_310_12001400.nc
+  hashes:
+    binhash: 8b2dc070fb11434f6f79908059ec80e0
+    md5: 1efa97c3318f5a7a9d1c2c06a0110523
+work/INPUT/cns_310_560630.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/cns_310_560630.nc
+  hashes:
+    binhash: 92f767a250330af51cfcec76bac9024a
+    md5: 3464ae155259e4e0e8029688ad685eff
+work/INPUT/cns_330_43um.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/cns_330_43um.nc
+  hashes:
+    binhash: 092fc2d8d0dfe971ab8723b2ad2d08e9
+    md5: 6ee15f5135ed09b30b84bbc681964595
+work/INPUT/cns_330_490630.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/cns_330_490630.nc
+  hashes:
+    binhash: a1c32b14db221e3c3259b358a5b7a794
+    md5: 91a831c14da2067473e7bed4e59a21bb
+work/INPUT/cns_330_490850.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/cns_330_490850.nc
+  hashes:
+    binhash: 1ba76859ad9bf66c431da46b971c1a6c
+    md5: ba1e49c9a6ecebc3641e4747398a93c1
+work/INPUT/cns_330_630700.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/cns_330_630700.nc
+  hashes:
+    binhash: 0a042597a14704f3773557a32edba3a7
+    md5: 629519244c14d493027f2563e96a28f0
+work/INPUT/cns_330_700850.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/cns_330_700850.nc
+  hashes:
+    binhash: 601c9dc5aa38440f5c19bee4d8d30841
+    md5: fb1f7a3b0d8669e2e5626d8b9f9c4119
+work/INPUT/cns_340_10701200.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/cns_340_10701200.nc
+  hashes:
+    binhash: 992313c78d0a06256b01bdddadfedd72
+    md5: 8cfad75c8b460ab6bf2ffd5991fc8a9a
+work/INPUT/cns_340_12001400.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/cns_340_12001400.nc
+  hashes:
+    binhash: 50fb0bcd9c22e998e27b70daba84c105
+    md5: bfd10c8776f023df92f5ae123f6a9de6
+work/INPUT/cns_340_560630.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/cns_340_560630.nc
+  hashes:
+    binhash: 34e79975d3b495240fb2c8cb9294205e
+    md5: a72a4738378cf5106b86e7c24ad2efc6
+work/INPUT/cns_348_43um.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/cns_348_43um.nc
+  hashes:
+    binhash: d7910bf2e78c53689bf16117ff6fe65d
+    md5: 134d7da71ed3bd786cb2c31c7c778f3c
+work/INPUT/cns_348_490630.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/cns_348_490630.nc
+  hashes:
+    binhash: d2b8a6578403ec7493522b19b7b65e73
+    md5: b01f9663380013c122bad2edb923691c
+work/INPUT/cns_348_490850.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/cns_348_490850.nc
+  hashes:
+    binhash: f4c4ac0406c00498d39f06c3e7e9b144
+    md5: 3e85167de4c362526d421b775a784401
+work/INPUT/cns_348_630700.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/cns_348_630700.nc
+  hashes:
+    binhash: d9c2a3bc7abbbb53627ca5d81ebb1b72
+    md5: cc9439d0a2558c231d7cf4fc8c9df162
+work/INPUT/cns_348_700850.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/cns_348_700850.nc
+  hashes:
+    binhash: d33f880f81b28e64552251221ed6ab45
+    md5: 57e536b32503a2135278c5cfbc5a65ed
+work/INPUT/cns_356_43um.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/cns_356_43um.nc
+  hashes:
+    binhash: 129dc9c0ce32de9c4ab89bd1c105b976
+    md5: 8c44a31bcaf9d5cf2ec194f643abd904
+work/INPUT/cns_356_490630.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/cns_356_490630.nc
+  hashes:
+    binhash: 35121093035fc58633b1924871bae7ad
+    md5: c19c06b9e565b8783c2a32d9ab0c7d84
+work/INPUT/cns_356_490850.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/cns_356_490850.nc
+  hashes:
+    binhash: 0d0c4b0dec7aeb413dd27834c8c21494
+    md5: a4537e1d0bc363e4ace39f9b2b3d6b72
+work/INPUT/cns_356_630700.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/cns_356_630700.nc
+  hashes:
+    binhash: 35c0928399e704f7f68a7eba879651ea
+    md5: 5f51d7a4f223c05d377afbcffd220d2e
+work/INPUT/cns_356_700850.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/cns_356_700850.nc
+  hashes:
+    binhash: ba4be994924cb0540310432cd04ccf3e
+    md5: 12384f6953c2b1d49c25de8e5cd50e77
+work/INPUT/cns_360_43um.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/cns_360_43um.nc
+  hashes:
+    binhash: c5640349e5710082fa952821f995f8ab
+    md5: 018d2850a1c8f4daa379e0fe5751aad6
+work/INPUT/cns_360_490630.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/cns_360_490630.nc
+  hashes:
+    binhash: 33e64ac8628b88e753f7d6ac7d278485
+    md5: 5468d5f7b3ace30e9273d721658ac598
+work/INPUT/cns_360_490850.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/cns_360_490850.nc
+  hashes:
+    binhash: 6de312993169e583c5cdc7068911c580
+    md5: 1ca25448ca23930ba1c96e179786c524
+work/INPUT/cns_360_630700.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/cns_360_630700.nc
+  hashes:
+    binhash: 2f71ed6b62251ab3f64fe790247e5191
+    md5: 2735c19e3ced08e1230f6f0e6483fa29
+work/INPUT/cns_360_700850.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/cns_360_700850.nc
+  hashes:
+    binhash: 34028704b0c7356b2fc85d0c3b5ffcd7
+    md5: 940b74238ddf9645434db537553bb06b
+work/INPUT/cns_375_10701200.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/cns_375_10701200.nc
+  hashes:
+    binhash: 80b40636430de0f8e88da522aa2e902e
+    md5: f038b20d85eb8a2f94cfa91988182bd9
+work/INPUT/cns_375_12001400.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/cns_375_12001400.nc
+  hashes:
+    binhash: 78383000101583389566b2ba92738e9e
+    md5: d8faaa96208babe4d89cfa31ef30c2cc
+work/INPUT/cns_375_560630.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/cns_375_560630.nc
+  hashes:
+    binhash: b7a1df73544cad8cc78313ed95395914
+    md5: dce52a7d9e5bdb18ac745f115caa9248
+work/INPUT/cns_4000_12001400.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/cns_4000_12001400.nc
+  hashes:
+    binhash: 690e3b0f55b7624670ee7dd677eb47ba
+    md5: db6a9251c65efcaef5dfb049caf730eb
+work/INPUT/cns_500_10701200.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/cns_500_10701200.nc
+  hashes:
+    binhash: f43333fa47f6a770645aeeaa77bbd6b8
+    md5: bc631174bb140d746ddd56c93b12035b
+work/INPUT/cns_500_12001400.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/cns_500_12001400.nc
+  hashes:
+    binhash: c98b2cad54870611e8bb4930f3ac65e7
+    md5: 033f2e3229eb5c5e4eb59b57c2473ad6
+work/INPUT/cns_500_560630.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/cns_500_560630.nc
+  hashes:
+    binhash: ba1fff1da1e4a2f28681a4041033c92f
+    md5: a417274822c6a292864dcece92b8e384
+work/INPUT/cns_600_43um.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/cns_600_43um.nc
+  hashes:
+    binhash: 8eed855efd688fd2cc47581cddb5df43
+    md5: 0b2e65529844bada73b882146b10b215
+work/INPUT/cns_600_490630.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/cns_600_490630.nc
+  hashes:
+    binhash: 9b1807e299fb15fc00664558ac66f892
+    md5: 03870e265aea101dba718455fcab959a
+work/INPUT/cns_600_490850.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/cns_600_490850.nc
+  hashes:
+    binhash: 966c4fdf0e97003d71c5f778db3b2f29
+    md5: 221c0102bff80b6a8315dd70f38fbe80
+work/INPUT/cns_600_630700.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/cns_600_630700.nc
+  hashes:
+    binhash: 5fac1c349fdf912c65f331074ed447ef
+    md5: b52d8e8af79951a07db5bcfb2848063e
+work/INPUT/cns_600_700850.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/cns_600_700850.nc
+  hashes:
+    binhash: d72464a81d8bd5a7cb226f665d16031b
+    md5: ef13cdd238486f0925f1999ca23c1353
+work/INPUT/cns_660_43um.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/cns_660_43um.nc
+  hashes:
+    binhash: 9562ff572947c28b6ec4e4597aec0354
+    md5: a96a641e672f00771c1fd7f04f9761da
+work/INPUT/cns_660_490630.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/cns_660_490630.nc
+  hashes:
+    binhash: afd852d3d36c19a2a3df434041749f95
+    md5: e14c2f23c5a5d7a8f8fef435a23ffd21
+work/INPUT/cns_660_490850.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/cns_660_490850.nc
+  hashes:
+    binhash: f4f24a1ad4cc8894ea4e554febbf997b
+    md5: 2e18adeedb078f6b5d3a896e402262c8
+work/INPUT/cns_660_630700.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/cns_660_630700.nc
+  hashes:
+    binhash: a59841dff88ed2671e15a967dc0ab30b
+    md5: 13ebdd60f643a9f84caafae8f2a42dc1
+work/INPUT/cns_660_700850.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/cns_660_700850.nc
+  hashes:
+    binhash: a852e43910b02bb232ebe10dab4e00df
+    md5: f310d28989fb0855d8c788eba0c561f4
+work/INPUT/cns_700_12001400.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/cns_700_12001400.nc
+  hashes:
+    binhash: 900819f7f569043bec9c2914d6a0c883
+    md5: 224d4c361f946968fed162eb233b04f9
+work/INPUT/co2_gblannualdata:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/co2_gblannualdata
+  hashes:
+    binhash: f3f9b874aed774d29c96b9c242455283
+    md5: c0994c33b5a79e60e64b0a48133fb329
+work/INPUT/conc_all.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/conc_all.nc
+  hashes:
+    binhash: 426528f7b0ec3eb3e713af0edb47f986
+    md5: d60a48ad1a201fd726186472507605d2
+work/INPUT/cover_type_field:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/cover_type_field
+  hashes:
+    binhash: 596fde4b8fb7dd76b78a2faef01ef7fe
+    md5: 7adff4937061d2ca0dc6dc3daf6eb346
+work/INPUT/eftsw4str:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/eftsw4str
+  hashes:
+    binhash: 22d731c4ac84531d9fdc0c255035912b
+    md5: f1a635e69d0011260f652c12e42685d1
+work/INPUT/emissions.ch3i.GEOS4x5.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/emissions.ch3i.GEOS4x5.nc
+  hashes:
+    binhash: cd14c2af892278566cd5ecb1922c2aab
+    md5: 66a70cf25eecc9902b73d3871c3cb9a2
+work/INPUT/esf_sw_input_data_n38b18:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/esf_sw_input_data_n38b18
+  hashes:
+    binhash: 09d4c052048a8ca7dbca47765687a63d
+    md5: a32b9d1a07c8cad20fb1a4b608c84c63
+work/INPUT/esf_sw_input_data_n72b25:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/esf_sw_input_data_n72b25
+  hashes:
+    binhash: b74adc6f000b5ae905375f42683cb238
+    md5: f1a635e69d0011260f652c12e42685d1
+work/INPUT/extlw_data.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/extlw_data.nc
+  hashes:
+    binhash: ae6319125aac45dd2225be0fe4868650
+    md5: 892e0ff3e567cfe51f3d2cabd4c17a17
+work/INPUT/extsw_data.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/extsw_data.nc
+  hashes:
+    binhash: 35b881dc06f55f28567e983acd5f9515
+    md5: 1efb2a776439994e002152ce5e7a4fb2
+work/INPUT/f113_gblannualdata:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/f113_gblannualdata
+  hashes:
+    binhash: 803162dfdb8f4cca4d0aaa2265b9ca1c
+    md5: ce653e2de6e1a89ea016cc32f0131a3c
+work/INPUT/f11_gblannualdata:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/f11_gblannualdata
+  hashes:
+    binhash: b4dee7c142d55241220118466b14f2bd
+    md5: ce653e2de6e1a89ea016cc32f0131a3c
+work/INPUT/f12_gblannualdata:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/f12_gblannualdata
+  hashes:
+    binhash: 667ac1b7f7c53c7bccb0134a9b2ac891
+    md5: ce653e2de6e1a89ea016cc32f0131a3c
+work/INPUT/f22_gblannualdata:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/f22_gblannualdata
+  hashes:
+    binhash: ff5152ee3f5914eb0dd55c204693e216
+    md5: ce653e2de6e1a89ea016cc32f0131a3c
+work/INPUT/grid_spec.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/grid_spec.nc
+  hashes:
+    binhash: d5ca3726314d1fad8e9fb863aeea7332
+    md5: 1bd136ee2f405a2c19e08a3a798a01ff
+work/INPUT/ground_type_field:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/ground_type_field
+  hashes:
+    binhash: 0930220b6b0df42176e043c0b7b73f88
+    md5: ff397b7a7bbf3f88d52073f6149bf890
+work/INPUT/groundwater_residence_time_field:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/groundwater_residence_time_field
+  hashes:
+    binhash: 391d861b48743585cd4a6671022b6edd
+    md5: 5897683d71056910f7717f16f63f6c25
+work/INPUT/h2o12001400_hi00_data:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/h2o12001400_hi00_data
+  hashes:
+    binhash: a1d932672ee22796dc5f291aa4e1c15a
+    md5: efc406dcc5f79c31fc887ef1fb289f18
+work/INPUT/h2o12001400_hi92_data:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/h2o12001400_hi92_data
+  hashes:
+    binhash: 502720af65fa286ee4802f9c103ac508
+    md5: 031056d846c3a2ac065700a07b03d269
+work/INPUT/h2ockd2.1_corrdata:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/h2ockd2.1_corrdata
+  hashes:
+    binhash: de86ed417af3d8e500032fb46737bd56
+    md5: 47f888018c018e1f0b959cbd2a937f1e
+work/INPUT/h2ockd2.1_data:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/h2ockd2.1_data
+  hashes:
+    binhash: aa3bc6f729a85b8d24525d7ae24736fe
+    md5: bb91c6c3eb233875af457a0c7ff14a19
+work/INPUT/h2ockd2.4_corrdata:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/h2ockd2.4_corrdata
+  hashes:
+    binhash: 8d44bb4fcd984d7d08e004d3eda5a8c8
+    md5: d7c1a3262fa9454d59b2d62e1baa888c
+work/INPUT/h2ocoeff_ckd_0_3000_10cm_hi00:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/h2ocoeff_ckd_0_3000_10cm_hi00
+  hashes:
+    binhash: 07ed0aa2889c9228a5006a17808aa4b8
+    md5: 63f268355b7267bd1edfa08b6b8ef5ce
+work/INPUT/h2ocoeff_ckd_speccombwidebds_hi00:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/h2ocoeff_ckd_speccombwidebds_hi00
+  hashes:
+    binhash: 79c01eefdc7a5dd48cd0a895d06ffdc0
+    md5: 762917e91b14bd2c1cf34be1cdd1cfc1
+work/INPUT/h2ocoeff_ckd_speccombwidebds_hi92:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/h2ocoeff_ckd_speccombwidebds_hi92
+  hashes:
+    binhash: e608757ab77f16f317663f30172a682c
+    md5: ed79f88702df31deaf2ed5fbe2dfdb12
+work/INPUT/h2ocoeff_rsb_0_3000_10cm_hi00:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/h2ocoeff_rsb_0_3000_10cm_hi00
+  hashes:
+    binhash: 236ab805fc75a82e5a5cf7e614650f42
+    md5: 08f3f70b5a2c459de44d9d912cac6740
+work/INPUT/h2ocoeff_rsb_speccombwidebds_hi00:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/h2ocoeff_rsb_speccombwidebds_hi00
+  hashes:
+    binhash: 25cf2204b0dadfb4a401ce6a7e3b7baf
+    md5: 4b598a222e99f3ef68bb51d9b694a5c0
+work/INPUT/h2ocoeff_rsb_speccombwidebds_hi92:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/h2ocoeff_rsb_speccombwidebds_hi92
+  hashes:
+    binhash: f6f1a9f59478524dd6e57586b1505702
+    md5: aa651af38a04040732337c5844627e07
+work/INPUT/id1ch4n2:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/id1ch4n2
+  hashes:
+    binhash: 4d4ba9a9ca268d6e1ed343d7e19251bb
+    md5: 3cdefbeef49626b5c5a5dc91cb496b24
+work/INPUT/id1o3:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/id1o3
+  hashes:
+    binhash: 3c1253f1124fdb65bd32acf5c188e530
+    md5: c2e4f9a7e4c37ea5182613ff5d6b9242
+work/INPUT/id2h2obdckd2p1:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/id2h2obdckd2p1
+  hashes:
+    binhash: 844746dc6138c784a87c285193e26c4f
+    md5: b9d053ce3d6be25ecfa5e958551a5c38
+work/INPUT/id2h2obdfull:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/id2h2obdfull
+  hashes:
+    binhash: 424bd5ac0418dc4f378c611d7179cd86
+    md5: 8689b817655629aa05a327157e4358ca
+work/INPUT/id2h2orbts:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/id2h2orbts
+  hashes:
+    binhash: 7378c122d94117f9914a39c13c78b0b7
+    md5: d4797b3b49cf3f32b801be0b7bf6eef7
+work/INPUT/init_conditions.txt:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/init_conditions.txt
+  hashes:
+    binhash: 2b46600abfc987755f7b4abafebdbe7e
+    md5: 9444889d923d8f744292ab340dda58d9
+work/INPUT/land_hgrid.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/land_hgrid.nc
+  hashes:
+    binhash: 3f353e9ce126f6e135e0dff8360e4175
+    md5: efebb76d7416b088c3af4c28650ea6c8
+work/INPUT/land_mask.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/land_mask.nc
+  hashes:
+    binhash: 5842d99284b60f1f48ef4a9a4e4808ff
+    md5: cc544edbe5e0b121ba295373a66e567a
+work/INPUT/land_mosaic.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/land_mosaic.nc
+  hashes:
+    binhash: eed3db2222fb4bb41702879d977e1923
+    md5: 36a7ec4e77bd475bd73b100f3b16f28b
+work/INPUT/land_mosaic_tile1Xocean_mosaic_tile1.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/land_mosaic_tile1Xocean_mosaic_tile1.nc
+  hashes:
+    binhash: 791381cf413d9079be0a6e4d86b4a561
+    md5: 28f24dff9a6ec8299c377e7d20b8081b
+work/INPUT/lean_solar_spectral_data.dat:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/lean_solar_spectral_data.dat
+  hashes:
+    binhash: fd553eb2235e19f22e542da3edf5b26a
+    md5: 7065c941976027b169204f4e279e659c
+work/INPUT/n2o_gblannualdata:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/n2o_gblannualdata
+  hashes:
+    binhash: 8c1283cdf3dd58329e08034e13e91577
+    md5: 9a5416442943b62543c1b65ca0dc51c9
+work/INPUT/navy_topography.data.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/navy_topography.data.nc
+  hashes:
+    binhash: f0262f6a5d388b411399ec848ae4fce4
+    md5: e166a597b6a3bdea476cfeb41870be4b
+work/INPUT/o3.climatology.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/o3.climatology.nc
+  hashes:
+    binhash: b1ef927f6c3a0823489c7dee570453a4
+    md5: affbbad15e04c552325b68f5ad2e314f
+work/INPUT/o39001200_hi00_data:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/o39001200_hi00_data
+  hashes:
+    binhash: 69b477e80c6588b00035554310ba403e
+    md5: fd3473dabd978b345005857e5e32b026
+work/INPUT/o39001200_hi92_data:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/o39001200_hi92_data
+  hashes:
+    binhash: b8ad308f8e3de9590d378a7730f792c0
+    md5: c1dc4ee1b8a6703fdb288589a5d21b38
+work/INPUT/ocean_hgrid_1x1.5.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/ocean_hgrid_1x1.5.nc
+  hashes:
+    binhash: 5ac6768ef43d5894395791060df49e38
+    md5: eafd038088e52d149e63cf5add3504c6
+work/INPUT/ocean_mask.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/ocean_mask.nc
+  hashes:
+    binhash: 23f305fa23bdd8f6d176e157478aeaa1
+    md5: 6b36d99d908ca43a2ce0a87997c5fbef
+work/INPUT/ocean_mosaic.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/ocean_mosaic.nc
+  hashes:
+    binhash: 5674490db5f4414ca01bc289d35edcaa
+    md5: e18fc635dd0a558651071c3ae9ef8767
+work/INPUT/ocean_temp_salt.res.82S.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/ocean_temp_salt.res.82S.nc
+  hashes:
+    binhash: f5a8120e24e8c97a50536d50fc1ef35e
+    md5: 345e26f039001973b5fa066db2491e06
+work/INPUT/ocean_vgrid.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/ocean_vgrid.nc
+  hashes:
+    binhash: 8b467507e0e30551b149303775dee0fa
+    md5: a205f7a0798c05f944b2212baad7092a
+work/INPUT/omgsw_data.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/omgsw_data.nc
+  hashes:
+    binhash: f2af647fe251ce4f328cb3155a728656
+    md5: 8c774b69b956628588f2788f4a17b343
+work/INPUT/radfn_5-2995_100-490k:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/radfn_5-2995_100-490k
+  hashes:
+    binhash: 8ae8d2be15f1565997fd86b6e3bbe34c
+    md5: a0189a9ca6a9e613a84686e61cd3ef22
+work/INPUT/randelo3data:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/randelo3data
+  hashes:
+    binhash: 0233949d97e6a9c92e52e742b2be29f9
+    md5: 9142131461378799c505c4e18c7a300b
+work/INPUT/river_destination_default:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/river_destination_default
+  hashes:
+    binhash: e34a03d8ce2d155ce5e339e98c03f6f8
+    md5: d4b61f06b15f5608ea0b477a33c8bfb9
+work/INPUT/river_destination_field:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/river_destination_field
+  hashes:
+    binhash: dfbadedd2f70614d0741b4b6b1c33354
+    md5: c27db2c0eeba085818e383b11277b38e
+work/INPUT/roughness_amp.82S.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/roughness_amp.82S.nc
+  hashes:
+    binhash: 40b272e9892846266e440b0cc0f0f6d4
+    md5: 9d7b45818c9a164999b6177361b41e79
+work/INPUT/roughness_amp.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/roughness_amp.nc
+  hashes:
+    binhash: b09b5c79a1855e321106591cbb928b5a
+    md5: 3ae1209f0764d0d282ea1a2932266dba
+work/INPUT/seasonal_ozone:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/seasonal_ozone
+  hashes:
+    binhash: e88da9ae40624a4c8584b52802df21c4
+    md5: f33eba5db3f4192b933fbb1204b6b623
+work/INPUT/stdlvls:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/stdlvls
+  hashes:
+    binhash: c16d158b488f162b52e0bdd3b5c1fdf8
+    md5: b50ff2ed5b6d65a0baf6494339fe38c3
+work/INPUT/swstratendramadata:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/swstratendramadata
+  hashes:
+    binhash: d7ddaf074d87ab4cb1609269c47b8180
+    md5: 5a401c0cc5dbbd608f7bffc16e4184c2
+work/INPUT/tideamp.82S.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/tideamp.82S.nc
+  hashes:
+    binhash: bf63d1b1fccaee2537cd301224c51077
+    md5: 9b23930b6428f186fd6175949fc1b907
+work/INPUT/tideamp.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/tideamp.nc
+  hashes:
+    binhash: 8c120838b257e0ae6a07ccd4cb7b06c9
+    md5: 2ea9309a34e373977954e688825ba078
+work/INPUT/topog.82S.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/topog.82S.nc
+  hashes:
+    binhash: 106f77186e93deda880f20c6da368afe
+    md5: 60c1a9c9aa155512fd7d8efd59f1e205
+work/INPUT/topog.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/topog.nc
+  hashes:
+    binhash: 07232bc683b549a678a1c3e757645d33
+    md5: af06edb3226d3a8fe8f9657031dd8046
+work/INPUT/tracer_set_01.nc:
+  fullpath: /g/data/y99/dkh157/tmm_khatiwala/Matrix_PI_1.5/tracer_sets/tracer_set_01.nc
+  hashes:
+    binhash: 6f70617673bf15e361859a7662523c46
+    md5: d6c65710b157ae2fbfe8e0694b29dd93
+work/INPUT/zonal_ozone_data.nc:
+  fullpath: /g/data/y99/dkh157/mom/input/CM2_1.5/zonal_ozone_data.nc
+  hashes:
+    binhash: a7aa1cfcf3eb9c49671068165b3a87a3
+    md5: 3a4b11f7dfe92d08680d92d5034b868a
